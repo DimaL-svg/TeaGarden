@@ -1,0 +1,42 @@
+[21-May-2026 15:31:29 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:31:29 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:31:34 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:35:16 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:35:16 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:35:17 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/TeaGarden_Core/artisan(10): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22

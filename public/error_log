@@ -1,0 +1,195 @@
+[20-May-2026 17:55:39 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:55:39 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:55:41 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:55:41 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:56:59 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:56:59 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:00 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:00 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:01 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:01 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:02 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:02 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:02 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:02 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:37 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:37 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:38 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:38 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:52 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 17:57:52 UTC] PHP Fatal error:  require(): Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:02:59 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:02:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:01 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:01 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:16 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:04:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:05:32 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:05:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:08:55 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:08:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:08:56 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:08:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:11:10 UTC] PHP Warning:  require(/home4/teagarde/public_html/../../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:11:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 14
+[20-May-2026 18:20:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ReflectionProperty::isVirtual() in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php:198
+Stack trace:
+#0 /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php(69): Symfony\Component\VarDumper\Caster\Caster::getClassProperties()
+#1 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(371): Symfony\Component\VarDumper\Caster\Caster::castObject()
+#2 /home4/teagarde/vendor/symfony/var-dumper/Cloner/VarCloner.php(127): Symfony\Component\VarDumper\Cloner\AbstractCloner->castObject()
+#3 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(316): Symfony\Component\VarDumper\Cloner\VarCloner->doClone()
+#4 /home4/teagarde/vendor/symfony/error-handler/Exception/FlattenException.php(112): Symfony\Component\VarDumper\Cloner\AbstractCloner->cloneVar()
+#5 /home4/teagarde/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php(70): Symfony\Component\ErrorHandler\Exception\FlattenException::createWithDataRepresentation()
+#6 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Symfony\Component\ErrorHandler\ErrorRenderer\HtmlErrorRenderer->render()
+#7 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(896): Illuminate\Foundation\Exceptions\Handler->renderExceptionWithSymfony()
+#8 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(871): Illuminate\Foundation\Exceptions\Handler->renderExceptionContent()
+#9 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(850): Illuminate\Foundation\Exceptions\Handler->convertExceptionToResponse()
+#10 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(741): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#11 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(628): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#12 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#13 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#14 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#15 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#16 {main}
+  thrown in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php on line 198
+[20-May-2026 18:20:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ReflectionProperty::isVirtual() in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php:198
+Stack trace:
+#0 /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php(69): Symfony\Component\VarDumper\Caster\Caster::getClassProperties()
+#1 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(371): Symfony\Component\VarDumper\Caster\Caster::castObject()
+#2 /home4/teagarde/vendor/symfony/var-dumper/Cloner/VarCloner.php(127): Symfony\Component\VarDumper\Cloner\AbstractCloner->castObject()
+#3 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(316): Symfony\Component\VarDumper\Cloner\VarCloner->doClone()
+#4 /home4/teagarde/vendor/symfony/error-handler/Exception/FlattenException.php(112): Symfony\Component\VarDumper\Cloner\AbstractCloner->cloneVar()
+#5 /home4/teagarde/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php(70): Symfony\Component\ErrorHandler\Exception\FlattenException::createWithDataRepresentation()
+#6 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Symfony\Component\ErrorHandler\ErrorRenderer\HtmlErrorRenderer->render()
+#7 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(896): Illuminate\Foundation\Exceptions\Handler->renderExceptionWithSymfony()
+#8 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(871): Illuminate\Foundation\Exceptions\Handler->renderExceptionContent()
+#9 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(850): Illuminate\Foundation\Exceptions\Handler->convertExceptionToResponse()
+#10 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(741): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#11 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(628): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#12 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#13 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#14 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#15 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#16 {main}
+  thrown in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php on line 198
+[20-May-2026 18:32:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ReflectionProperty::isVirtual() in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php:198
+Stack trace:
+#0 /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php(69): Symfony\Component\VarDumper\Caster\Caster::getClassProperties()
+#1 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(371): Symfony\Component\VarDumper\Caster\Caster::castObject()
+#2 /home4/teagarde/vendor/symfony/var-dumper/Cloner/VarCloner.php(127): Symfony\Component\VarDumper\Cloner\AbstractCloner->castObject()
+#3 /home4/teagarde/vendor/symfony/var-dumper/Cloner/AbstractCloner.php(316): Symfony\Component\VarDumper\Cloner\VarCloner->doClone()
+#4 /home4/teagarde/vendor/symfony/error-handler/Exception/FlattenException.php(112): Symfony\Component\VarDumper\Cloner\AbstractCloner->cloneVar()
+#5 /home4/teagarde/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php(70): Symfony\Component\ErrorHandler\Exception\FlattenException::createWithDataRepresentation()
+#6 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(955): Symfony\Component\ErrorHandler\ErrorRenderer\HtmlErrorRenderer->render()
+#7 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(929): Illuminate\Foundation\Exceptions\Handler->renderExceptionWithSymfony()
+#8 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(904): Illuminate\Foundation\Exceptions\Handler->renderExceptionContent()
+#9 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(883): Illuminate\Foundation\Exceptions\Handler->convertExceptionToResponse()
+#10 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(774): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#11 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(661): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#12 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(221): Illuminate\Foundation\Exceptions\Handler->render()
+#13 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(198): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse()
+#14 /home4/teagarde/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException()
+#15 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#16 {main}
+  thrown in /home4/teagarde/vendor/symfony/var-dumper/Caster/Caster.php on line 198
+[21-May-2026 15:12:27 UTC] PHP Warning:  require(/home4/teagarde/public_html/../vendor/autoload.php): Failed to open stream: No such file or directory in /home4/teagarde/public_html/index.php on line 18
+[21-May-2026 15:12:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home4/teagarde/public_html/../vendor/autoload.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home4/teagarde/public_html/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home4/teagarde/public_html/index.php on line 18
+[21-May-2026 15:18:39 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:20:37 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:23:23 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:23:33 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:23:34 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:23:49 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:25:01 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:35:09 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:37:30 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
+[21-May-2026 15:38:58 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.3.30. in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home4/teagarde/TeaGarden_Core/vendor/composer/autoload_real.php(25): require()
+#1 /home4/teagarde/TeaGarden_Core/vendor/autoload.php(22): ComposerAutoloaderInit9322ef706c8b6eafad0397cf1a6807d8::getLoader()
+#2 /home4/teagarde/public_html/index.php(17): require('/home4/teagarde...')
+#3 {main}
+  thrown in /home4/teagarde/TeaGarden_Core/vendor/composer/platform_check.php on line 22
