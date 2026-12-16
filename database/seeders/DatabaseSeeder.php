@@ -228,30 +228,28 @@ class DatabaseSeeder extends Seeder
 
     {
 
-        foreach ($items as $item) {
-
-            Product::updateOrCreate(
-
+foreach ($items as $item) {
+            $product = Product::updateOrCreate(
                 ['name' => $item['name']],
-
                 [
-
                     'category_id' => $catId,
-
                     'sub_category' => $item['sub'],
-
                     'description' => $item['desc'] ?? 'Опис товару для чайної церемонії.',
-
                     'image' => $defaultImg,
-
-                    'prices' => $item['price']
-
                 ]
-
             );
 
+
+            foreach ($item['price'] as $weight => $price) {
+                $product->variants()->updateOrCreate(
+                    ['weight' => $weight], 
+                    [
+                        'price' => $price,
+                        'stock' => 20,
+                    ]
+                );
+            }
         }
 
     }
-
 }
