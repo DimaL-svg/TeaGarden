@@ -18,4 +18,4 @@ RUN chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cac
 
 EXPOSE 8000
 
-CMD php artisan package:discover --ansi && php artisan config:clear && php artisan route:cache && php artisan view:cache && php artisan serve --host=0.0.0.0 --port=${PORT:-8000}
+CMD rm -rf public/storage && php artisan storage:link && php artisan package:discover --ansi && php artisan config:clear && php artisan route:cache && php artisan view:cache && php artisan serve --host=0.0.0.0 --port=${PORT:-8000}

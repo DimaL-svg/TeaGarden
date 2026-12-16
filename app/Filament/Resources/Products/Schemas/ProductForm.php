@@ -18,7 +18,6 @@ class ProductForm
         return $form->schema([
             Grid::make(3)->schema([
 
-                // ================= ЛІВА ЧАСТИНА (2/3) =================
                 Grid::make(1)
                     ->schema([
 
@@ -69,7 +68,6 @@ class ProductForm
                     ])
                     ->columnSpan(2), 
 
-                // ================= ПРАВА ЧАСТИНА (1/3) =================
                 Section::make('Медіа та Категоризація')
                     ->schema([
 
@@ -90,7 +88,6 @@ class ProductForm
                             ->preload()
                             ->required(),
 
-                        // 🔥 ТВІЙ "КОСТИЛЬ": Жорстко прописаний список, який пише текст у БД
                         Select::make('sub_category')
                             ->label('Підкатегорія / Тип')
                             ->options([

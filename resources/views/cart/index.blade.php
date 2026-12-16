@@ -21,7 +21,7 @@
         @if($cart && count($cart) > 0)
             <div class="flex flex-col lg:flex-row gap-8 items-start">
                 
-{{-- 🍵 1. СПИСОК ТОВАРІВ (Ліва колонка) --}}
+{{-- 1. СПИСОК ТОВАРІВ (Ліва колонка) --}}
 <div class="w-full lg:w-2/3" data-aos="fade-right">
     <div class="bg-white/40 backdrop-blur-sm p-4 sm:p-6 rounded-[2rem] border border-black/5 shadow-sm">
         

@@ -30,7 +30,6 @@ class ProductResource extends Resource
         return \App\Filament\Resources\Products\Tables\ProductsTable::configure($table);
     }
 
-    // 🔥 ЛОГІКА ЗБЕРЕЖЕННЯ АТРИБУТІВ
     public static function afterCreate($record, array $data): void
     {
         static::syncAttributes($record, $data);
@@ -46,13 +45,10 @@ class ProductResource extends Resource
         if (isset($data['attributes'])) {
             $syncData = [];
             foreach ($data['attributes'] as $item) {
-                // attribute_id — це ключ, value — це значення з півота
                 $syncData[$item['attribute_id']] = ['value' => $item['value']];
             }
-            // Синхронізуємо зв'язок Many-to-Many
             $record->attributes()->sync($syncData);
         } else {
-            // Якщо масив порожній, видаляємо всі характеристики
             $record->attributes()->sync([]);
         }
     }

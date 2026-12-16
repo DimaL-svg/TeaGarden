@@ -15,7 +15,6 @@ class ArticleResource extends Resource
     protected static ?string $pluralModelLabel = 'Статті';
     protected static ?string $modelLabel = 'Стаття';
 
-    // 🔥 Сувора типізація Filament v3 (?string) замість v5
     protected static ?string $navigationGroup = 'Вміст';
     protected static ?int $navigationSort = 1;
 

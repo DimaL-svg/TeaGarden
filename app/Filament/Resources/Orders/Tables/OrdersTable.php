@@ -76,14 +76,12 @@ class OrdersTable
             ])
             ->defaultSort('created_at', 'desc') 
             
-            // 🔥 Рядки повністю неклікабельні
             ->recordUrl(null)
             
             ->filters([
                 //
             ])
             ->actions([
-                // Кнопку перегляду повністю прибрано
 
                 Action::make('ship')
                     ->label('Відправити')

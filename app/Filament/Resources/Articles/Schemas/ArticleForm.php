@@ -22,10 +22,8 @@ class ArticleForm
                     ->label('Заголовок')
                     ->required()
                     ->maxLength(255)
-                    ->live(onBlur: true) // Спрацьовує, коли перемикаєшся на інше поле
+                    ->live(onBlur: true) 
                     ->afterStateUpdated(function (Set $set, $state) {
-                        // Автоматично генеруємо slug. Оскільки заголовок українською, 
-                        // використовуємо Str::slug, який підтримує кодування
                         $set('slug', Str::slug($state, '-', 'uk'));
                     }),
 
@@ -33,7 +31,7 @@ class ArticleForm
                     ->label('Посилання (Slug)')
                     ->required()
                     ->maxLength(255)
-                    ->unique(ignoreRecord: true) // Захист від однакових посилань
+                    ->unique(ignoreRecord: true) 
                     ->helperText('Генерується автоматично з заголовка, але можна відредагувати'),
 
                 Select::make('tag')
