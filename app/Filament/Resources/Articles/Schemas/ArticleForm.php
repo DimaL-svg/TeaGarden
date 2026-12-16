@@ -34,18 +34,10 @@ class ArticleForm
                     ->unique(ignoreRecord: true) 
                     ->helperText('Генерується автоматично з заголовка, але можна відредагувати'),
 
-                Select::make('tag')
+                TextInput::make('tag')
                     ->label('Тег')
-                    ->options(function () {
-                        return Article::pluck('tag', 'tag')
-                            ->filter()
-                            ->toArray();
-                    })
-                    ->searchable()
-                    ->createOptionUsing(function (string $data) {
-                        return $data;
-                    })
-                    ->required(),
+                    ->required()
+                    ->maxLength(255),                
 
                 FileUpload::make('image')
                     ->label('Обкладинка')
