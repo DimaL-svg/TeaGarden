@@ -10,7 +10,7 @@ COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 WORKDIR /var/www/html
 COPY . .
 
-RUN composer install --no-dev --no-scripts --optimize-autoloader
+RUN composer install --no-scripts --optimize-autoloader
 RUN npm install && npm run build
 
 RUN php artisan storage:link || true
