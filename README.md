@@ -1,32 +1,30 @@
-# TeaGarden
+# TeaGarden — E-Commerce Tea Store
 
-An e-commerce web application for a tea and teaware store, built with **Laravel 11**, **Filament**, and **Tailwind CSS**.
+Full-stack e-commerce web application for a Chinese tea store, built with **Laravel 11**, **Filament**, **Tailwind CSS**, and **MySQL**.
 
-**Live Demo:** [teagarden.onrender.com](https://teagarden.onrender.com/)
+The application features a product catalog with weight and price variants, shopping cart, order checkout, Nova Poshta delivery integration, WayForPay online payments, and an administrative panel.
+
+- **Live Demo:** [teagarden.onrender.com](https://teagarden.onrender.com)
+- **Backend:** PHP 8.4, Laravel 11
+- **Frontend:** Tailwind CSS, JavaScript, Vite
+- **Admin Panel:** Filament
+- **Database:** MySQL 8.0 (TiDB Cloud in production)
+- **Infrastructure:** Docker, Docker Compose, Render
+
+---
 
 ## Features
 
-- Product catalog with 60+ seeded tea and teaware products across 6 categories.
-- Shopping cart and order checkout flow.
-- **WayForPay** payment gateway integration.
-- **Nova Poshta** API integration for delivery options.
-- Custom admin panel powered by **Filament** for catalog, orders, and content management.
-- Background queue support.
-- Dockerized development environment using Docker Compose.
+- Product catalog with categories, subcategories, and weight/price variants.
+- Shopping cart and order checkout.
+- **Nova Poshta API** integration for selecting cities, branches, and parcel lockers.
+- Graceful fallback when the Nova Poshta API key is not configured.
+- **WayForPay** online payment integration (Sandbox mode).
+- **Filament** admin panel for managing products, categories, and orders.
+- Automatic database migrations and seeding during Docker startup.
+- Preconfigured local administrator account.
 
-## Tech Stack
-
-| Category | Technologies |
-|---|---|
-| Backend | PHP 8.4, Laravel 11 |
-| Admin Panel | Filament, Livewire |
-| Frontend | JavaScript (ES6+), Tailwind CSS, Vite |
-| Database | MySQL 8.0, TiDB Cloud (production) |
-| Payments | WayForPay |
-| Delivery | Nova Poshta API |
-| Infrastructure | Docker, Docker Compose, Render |
-
-## Getting Started
+## Local Setup (Docker)
 
 ### Prerequisites
 
@@ -34,114 +32,83 @@ An e-commerce web application for a tea and teaware store, built with **Laravel 
 - Docker Desktop or Docker Engine
 - Docker Compose
 
-### Option 1: Docker (Recommended)
-
-Docker Compose automatically starts the Laravel application and MySQL database.
-
-**1. Clone the repository**
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/DimaL-svg/TeaGarden.git
 cd TeaGarden
 ```
 
-**2. Create the environment file**
+### 2. Create the environment file
 
 ```bash
 cp .env.example .env
 ```
 
-**3. Build and start the containers**
+### 3. Build and start containers
 
 ```bash
 docker compose up --build
 ```
 
-**4. Open the application**
+On startup, the container automatically:
 
-- Storefront: http://localhost:8000
-- Admin panel: http://localhost:8000/admin
+- Generates `APP_KEY` if it is not configured.
+- Runs database migrations.
+- Seeds the database with 60 products, categories, and a default local admin account.
 
-To stop the containers:
+### 4. Open the application
 
-```bash
-docker compose down
-```
+- **Storefront:** http://localhost:8000
+- **Admin Panel:** http://localhost:8000/admin
 
-To stop containers and remove the local database volume:
+### Default Local Admin Credentials
 
-```bash
-docker compose down -v
-```
+| Field | Value |
+|---|---|
+| Email | `admin@teagarden.local` |
+| Password | `holy8975` |
 
-### Option 2: Manual Installation
+> **Note:** These credentials are intended exclusively for local development. Never use them in a public production environment.
 
-**Prerequisites:**
-- PHP 8.3+
-- Composer
-- Node.js and npm
-- MySQL 8.0+
-
-**1. Clone the repository**
+If you encounter a `No application encryption key` error, run:
 
 ```bash
-git clone https://github.com/DimaL-svg/TeaGarden.git
-cd TeaGarden
+docker compose exec app php artisan key:generate
 ```
 
-**2. Install dependencies**
+Then restart the application container.
 
-```bash
-composer install
-npm install
-```
+## Payment Testing
 
-**3. Configure the environment**
+> **Important:** The project uses the **WayForPay Sandbox** (`test_merch_n1`). Never enter real bank card details during checkout. Use the gateway's officially supported test card details instead.
 
-```bash
-cp .env.example .env
-php artisan key:generate
-```
+Example test card:
 
-Update your `.env` file with your database credentials and API configuration:
+| Field | Value |
+|---|---|
+| Card Number | `4242 4242 4242 4242` |
+| Expiry Date | Any future date (e.g. `12/28`) |
+| CVV | Any 3 digits (e.g. `123`) |
 
-- Database connection
-- WayForPay credentials
-- Nova Poshta API key
+### Local Webhook Limitation
 
-**4. Run migrations and seed the database**
+When running locally at `localhost:8000`, WayForPay cannot reach your local server to send payment callbacks.
 
-```bash
-php artisan migrate --seed
-php artisan storage:link
-php artisan filament:assets
-```
+As a result, orders may remain in the **"Очікує оплати" (Pending Payment)** status in the database and admin panel.
 
-**5. Build frontend assets**
+This is expected behavior during local development and does not necessarily indicate a payment integration issue.
 
-```bash
-npm run build
-```
+## Integrations
 
-**6. Start the development server**
-
-```bash
-php artisan serve
-```
-
-The application will be available at http://localhost:8000.
-
-## Project Structure
-
-- `app/` — Application logic, models, and services.
-- `database/` — Migrations, factories, and seeders.
-- `resources/` — Frontend resources and views.
-- `routes/` — Application routes.
-- `public/` — Public assets.
-- `docker-compose.yml` — Docker services configuration.
+- **WayForPay:** Online payment processing with Sandbox support.
+- **Nova Poshta:** Delivery location selection through the official API.
+- **Filament:** Administrative interface for managing store data.
 
 ## Author
 
 **Dmytro Lytvynenko**
 
-GitHub: [@DimaL-svg](https://github.com/DimaL-svg)
+[GitHub Profile](https://github.com/DimaL-svg)
+
+[GitHub Repository](https://github.com/DimaL-svg/TeaGarden)
