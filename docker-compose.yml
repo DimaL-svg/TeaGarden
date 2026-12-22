@@ -12,14 +12,17 @@ services:
       - DB_PORT=3306
       - DB_DATABASE=teagarden
       - DB_USERNAME=teagarden
-      - MYSQL_ATTR_SSL_CA=
       - DB_PASSWORD=secret
+      - MYSQL_ATTR_SSL_CA=
       - PORT=8000
     depends_on:
       db:
         condition: service_healthy
     command: >
       sh -c "
+        if [ -z \"$$APP_KEY\" ]; then
+          export APP_KEY=$$(php artisan key:generate --show);
+        fi &&
         rm -rf public/storage public_html/storage &&
         php artisan storage:link &&
         php artisan package:discover --ansi &&
