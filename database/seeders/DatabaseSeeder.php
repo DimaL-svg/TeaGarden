@@ -21,7 +21,15 @@ class DatabaseSeeder extends Seeder
     public function run(): void
 
     {
-
+User::firstOrCreate(
+    ['email' => 'admin@teagarden.local'],
+    [
+        'name' => 'Admin',
+        'password' => Hash::make('holy8975'),
+        'is_admin' => 1,
+        'role' => 'admin',
+    ]
+);
         // 1. Створюємо всі категорії
 
         $categoriesData = [
