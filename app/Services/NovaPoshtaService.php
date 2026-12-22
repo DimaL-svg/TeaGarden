@@ -12,8 +12,8 @@ class NovaPoshtaService
 
     public function __construct()
     {
-        $this->apiKey = config('services.nova_poshta.api_key');
-        $this->baseUrl = config('services.nova_poshta.base_url');
+        $this->apiKey = (string) (config('services.nova_poshta.api_key') ?? '');
+        $this->baseUrl = (string) (config('services.nova_poshta.base_url') ?? 'https://api.novaposhta.ua/v2.0/json/');
     }
 
     /**
